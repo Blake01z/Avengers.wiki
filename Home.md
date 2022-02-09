@@ -2,4 +2,4 @@
  Hola desde mi wiki
 
 ### Para mas información 
-Contactarme aqui
+Contactarme aqui [Escribame aqui](Contact)
